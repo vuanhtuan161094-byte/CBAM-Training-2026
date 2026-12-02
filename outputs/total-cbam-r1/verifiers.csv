@@ -1,0 +1,5 @@
+entity,nab,country,evidence_scope,evidence_url,review_status
+EMICERT,ESYD,Greece,Electricity imported into EU,https://www.energy-community.org/topics/CBAM/verifiers.html,LISTED_CHECK_CERTIFICATE_AND_SECTOR_SCOPE
+Intertek Certification AB,SWEDAC,Sweden,Electricity imported into EU,https://www.energy-community.org/topics/CBAM/verifiers.html,LISTED_CHECK_CERTIFICATE_AND_SECTOR_SCOPE
+RINA SERVICES S.P.A.,ACCREDIA,Italy,Electricity imported into EU,https://www.energy-community.org/topics/CBAM/verifiers.html,LISTED_CHECK_CERTIFICATE_AND_SECTOR_SCOPE
+SGS ICS ITALIA S.R.L.,ACCREDIA,Italy,Electricity imported into EU,https://www.energy-community.org/topics/CBAM/verifiers.html,LISTED_CHECK_CERTIFICATE_AND_SECTOR_SCOPE
