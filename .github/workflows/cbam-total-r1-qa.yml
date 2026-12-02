@@ -1,0 +1,22 @@
+name: CBAM total R1 estimator tests
+on:
+  pull_request:
+    paths:
+      - 'outputs/total-cbam-r1/**'
+      - '.github/workflows/cbam-total-r1-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  estimator:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: outputs/total-cbam-r1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v test_calculator.py
+      - run: python calculator.py scenario.json

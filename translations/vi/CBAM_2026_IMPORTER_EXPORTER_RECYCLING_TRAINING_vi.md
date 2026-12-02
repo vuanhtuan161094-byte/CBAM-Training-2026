@@ -36,7 +36,7 @@
 
 ### IV. Tái chế, phế liệu — quy tắc kỹ thuật cần nhấn mạnh
 
-**2025/2547 Annex II F:** off-spec product, by-product, waste, scrap phát sinh ở một process **không tính vào activity level của process đó**; khi đi vào process khác, scrap được gán **0 embedded emissions** theo quy tắc. Đây là **SEE của phế liệu đầu vào**, không phải **SEE của sản phẩm tái chế đầu ra**. 
+**2025/2547 Annex II F:** off-spec product, by-product, waste, scrap phát sinh ở một process **không tính vào activity level của process đó**; khi đi vào process khác, scrap được gán **0 embedded emissions** theo quy tắc. Đây là **SEE của phế liệu đầu vào**, không phải **SEE của sản phẩm tái chế đầu ra**.
 
 **Thép BF–BOF / DRI–EAF:** Không tính upstream SEE cho scrap đầu vào theo quy tắc tương ứng, nhưng phải tính phát thải nhiên liệu/hoàn nguyên/điện cực và **carbon có trong scrap theo carbon mass balance**; gang, DRI, phôi từ process/cơ sở khác có precursor SEE; scrap nội bộ không được cộng thành output hàng hóa. **Annex IV 2025/2547** yêu cầu t scrap/t thép và **% pre-consumer scrap**; phân biệt 7204 ferrous scrap là nhóm **Except** trong Annex I 2023/956 với hàng thép thành phẩm khác.
 
@@ -44,7 +44,7 @@
 
 **Xi măng/clinker:** Hồi lưu bụi CKD, bypass dust và than/nhiên liệu thay thế phải ghi theo dòng và phương pháp; sinh khối chỉ zero-rated phần đáp ứng điều kiện, RDF có thể chứa carbon hóa thạch, không được tự giảm SEE theo “recycled content”. Cần clinker ratio và phương pháp cacbonat.
 
-**Phân bón, hydro, điện:** Không áp dụng credit scrap kim loại một cách máy móc. Thu hồi CO₂ chỉ loại trừ phần được phép và có bằng chứng chuỗi custody/sử dụng bền vững; dữ liệu điện actual cần thỏa điều kiện kỹ thuật, hợp đồng và đo đếm. 
+**Phân bón, hydro, điện:** Không áp dụng credit scrap kim loại một cách máy móc. Thu hồi CO₂ chỉ loại trừ phần được phép và có bằng chứng chuỗi custody/sử dụng bền vững; dữ liệu điện actual cần thỏa điều kiện kỹ thuật, hợp đồng và đo đếm.
 
 ### V. Ví dụ ước tính giả định — KHÔNG PHẢI DEFAULT EU
 
@@ -74,4 +74,4 @@
 8. [Access2Markets EVFTA](https://trade.ec.europa.eu/access-to-markets/en/content/vietnam).
 9. [Official sector guides 2026, 5a/5d/5e](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en), local PDFs from P0: `sources/official/originals/GUIDE-2026-5A.pdf`, `5D.pdf`, `5E.pdf`.
 
-**QA:** File DOCX/PDF tiếng Việt 8 trang và PowerPoint/PDF 13 slide đã xuất và kiểm bằng LibreOffice, PDF text/page count, ZIP CRC và render trang; file nhị phân của chuyên đề được cung cấp trong chat, **không chứa trong PR #9**, giữ toàn bộ 183 slide gốc và 2 lịch đào tạo không thay đổi. 
+**QA:** File DOCX/PDF tiếng Việt 8 trang và PowerPoint/PDF 13 slide đã xuất và kiểm bằng LibreOffice, PDF text/page count, ZIP CRC và render trang; file nhị phân của chuyên đề được cung cấp trong chat, **không chứa trong PR #9**, giữ toàn bộ 183 slide gốc và 2 lịch đào tạo không thay đổi.
