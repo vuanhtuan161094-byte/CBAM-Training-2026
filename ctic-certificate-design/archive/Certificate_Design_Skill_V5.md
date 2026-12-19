@@ -1,0 +1,13 @@
+---
+name: ctic-certificate-design-v5
+description: CTIC training certificate print design, editable masters, art sourcing and critique.
+---
+# Print design workflow
+1. Read the brief: horizontal EN left / VI right, vertical bilingual stacked or single language; two-sided landscape; no national motto, syllabus, CMP. No minimal redesign by default.
+2. Brand lockup: original mark immediately adjacent to stacked names or a single name in monolingual form. Never separate company names across two sides of logo; no recolor or simulated seal. Logo must remain legible on its background.
+3. Copy: use “Cấp cho” / “Awarded to” before name. Follow with completion/pass statement, exact training course and standard; do not imply professional certification/authorization. Maintain all editable data fields incl. DOB, duration, issue date, number, QR placeholder and signatory. Specimen label.
+4. Typography: Gentium Book Plus for academic typography, EB Garamond for Art Nouveau display, Noto Sans for metadata. Contrast by scale and weight; no artificial tracking or tiny caps for paragraphs. Check all Vietnamese glyphs. Keep names visually important. Choose coherent typesetting rather than default template styles.
+5. Artwork: use provenance-registered genuine ornamental artwork; review at output size. Do not use inaccessible links as proof of incorporation. Retain artwork source, adapted version and licenses. Clip ornamental fragments to their boundaries. Never imply security printing from ornamental appearance. Keep logo and text editable separate from art.
+6. Distinct layout families: H01 unified leaf-scroll frame with two-language center division; H02 enclosed language panels with bookplate art; V01 double band; V02 paired decorative rails; mono V03/V04 spacious hierarchy. Reverse is a unified credential design, not an invented fold or syllabus.
+7. Render, critique, refine, re-render, inspect text and corners at size. Review before approval. Anti-slop: no random ornament behind text, no mechanical repetition of same composition across all templates, no unverified branding, no gratuitous gold gradients. Evaluate quality independently of export success.
+8. Deliver editable PPTX, SVG text + vector artwork, PDF proof and 300 DPI previews. Do not claim MS PowerPoint or print QA if not actually performed. Artwork in PPTX is a replaceable raster image; SVG for editing ornament paths. Do not distribute font files. Validate current legal requirements before real issuance.

@@ -1,0 +1,7 @@
+# Failed iterations and lessons
+V1: 8 templates/11 faces; rejected generic fonts, crude programmatic repeated ornaments and weak bilingual placement.
+V2: GS01 A4 front/back; rejected unattractive back, mixed-line bilingual instead of English left/Vietnamese right, cut and awkward art.
+V3: 6 templates/8 faces; correct language orientation but user explicitly rejected unilateral minimalism.
+V4: 6 templates/8 faces using typesetting ornaments; user criticized “Chứng nhận rằng”, company names separated around logo, fonts, quality. V5 improved wording to “Cấp cho” / “Awarded to” and a unified brand lockup but still failed aesthetics; cropped historical ornament fragments looked cut, and backs were weak. V5 font choices (Gentium/EB Garamond/Noto Sans) are options, not aesthetic approval.
+V6: user permitted original ornament rendering, red/green from logo. Prompt requested many rich art directions but images became very colorful, floral-heavy and infographic/collage-like; several generated images contained fake CTIC logo or wrong text. Latest user rejected this. Do not use any generated completed certificate image or V6 floral asset as baseline. No accepted artwork exists.
+The task is a form design project, not an engineering platform; do not add needless software, repo scaffolding, automation or QA beyond real visual/print checks. Goal is professional tasteful credential, not ornament for ornament's sake. This supersedes older “no minimalist” vs “rich ornament” ambiguity: avoid both empty office-template look and decorative overload.
